@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nova AI</string>
+    <string name="nova_accessibility_desc">Permet à Nova AI de piloter l écran tactile, saisir du texte et effectuer des captures sur ordre exclusif du propriétaire.</string>
+</resources>
